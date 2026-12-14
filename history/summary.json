@@ -5,11 +5,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/weddingsbyeventcrafter.com.ico",
     "slug": "event-crafter-weddings",
     "status": "down",
-    "uptime": "93.08%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "100.00%",
-    "uptimeYear": "93.08%",
+    "uptime": "93.06%",
+    "uptimeDay": "90.70%",
+    "uptimeWeek": "98.67%",
+    "uptimeMonth": "99.69%",
+    "uptimeYear": "93.06%",
     "time": 0,
     "timeDay": 0,
     "timeWeek": 0,
@@ -76,7 +76,8 @@
       "2026-07-25": 501,
       "2026-07-26": 1230,
       "2026-07-27": 528,
-      "2026-07-28": 400
+      "2026-07-28": 400,
+      "2026-12-14": 134
     }
   }
 ]
